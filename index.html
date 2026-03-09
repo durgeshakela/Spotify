@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify - Your favourite music is here</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-blur"></div>
+  <div class="main"> 
+  <nav>
+    <ul>
+      <li class="brand"><img src="spotify.png" 
+        alt="spotify"></li>
+        <div class="sidebar"></div>
+          <li>🏠 Home</li>
+           <li>About</li>
+         <li>🔍 Search</li>
+            <li>📁 Library</li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+ <div class="songItem" id="0">Song 1</div>
+ <div class="songItem" id="1">Song 2</div>
+ <div class="songItem" id="2">Song 3</div>
+ <div class="songItem" id="3">Song 4</div>
+ 
+    <div class="songItem">
+        <img src="Gitar.jpg">
+        <span>Song Name</span>
+        <div class="songTime">
+        <span>3:45</span>
+<div>
+    <span id="currentTime">1:24 / 3:45</span>
+</div>`
+
+    </div>
+    </div>
+</div>
+
+
+<div class="bottom">
+    <input type="range" id="progressBar" min="0" value="0" max="100">
+
+    <div class="icons">
+        <span id="previous">⏮</span>
+        <span id="masterPlay">▶</span>
+        <span id="next">⏭</span>
+        <span id="shuffle">🔀</span>
+    </div>
+
+    <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+
+
+    <div class="songInfoBottom">
+        <span id="currentSongName">Horror Song</span>
+        
+    </div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
